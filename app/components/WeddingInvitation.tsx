@@ -65,7 +65,7 @@ const TRANSLATIONS = {
     groomParents: "Mrs. Sharda Singh & Shri Nand Kishore Singh",
     groomGrandparents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
     groomAddress: "Village & Post: Kohansi, District Varanasi – 221101",
-    brideFull: "Ayushmati Kusuman Singh",
+    brideFull: "Ayushmati Muskan Singh",
     brideParents: "Late Smt. Phool Kumari Devi & Late Shri Bhola Singh",
     brideGrandparents: "Mrs. Suman Singh & Shri Ajay Singh",
     brideAddress: "Village: Chandapur, Post: Lohata, District Varanasi",
@@ -82,7 +82,7 @@ const TRANSLATIONS = {
     withWarmth: "With Warmth & Reverence",
     withLoveFamilies: "With Love From Our Families",
     footerHeading: "We can't wait to celebrate with you",
-    footerCopy: "Parth & Kusuman • 11 December 2026 • Varanasi",
+    footerCopy: "Parth & Muskan • 11 December 2026 • Varanasi",
     events: {
       tilak: {
         name: "Tilak Ceremony & Feast",
@@ -169,7 +169,7 @@ const TRANSLATIONS = {
     groomParents: "श्रीमती शारदा सिंह एवं श्री नंद किशोर सिंह",
     groomGrandparents: "श्रीमती सुषमा सिंह एवं श्री जय प्रकाश सिंह",
     groomAddress: "ग्राम व पोस्ट: कोहनसी, जिला वाराणसी – 221101",
-    brideFull: "आयुष्मती कुसुमन सिंह",
+    brideFull: "आयुष्मती मुस्कान सिंह",
     brideParents: "स्व. श्रीमती फूल कुमारी देवी एवं स्व. श्री भोला सिंह",
     brideGrandparents: "श्रीमती सुमन सिंह एवं श्री अजय सिंह",
     brideAddress: "ग्राम: चंदापुर, पोस्ट: लोहता, जिला वाराणसी",
@@ -186,7 +186,7 @@ const TRANSLATIONS = {
     withWarmth: "स्नेह एवं आदर सहित",
     withLoveFamilies: "दर्शनाभिलाषी एवं परिवारजन",
     footerHeading: "आपके स्नेहिल आगमन की प्रतीक्षा में",
-    footerCopy: "पार्थ एवं कुसुमन • 11 दिसम्बर 2026 • वाराणसी",
+    footerCopy: "पार्थ एवं मुस्कान • 11 दिसम्बर 2026 • वाराणसी",
     events: {
       tilak: {
         name: "तिलक समारोह एवं प्रीतिभोज",
@@ -287,7 +287,7 @@ export default function WeddingInvitation() {
 
   const t = TRANSLATIONS[lang];
   const groomDisplay = lang === "hi" ? "पार्थ" : WEDDING_CONFIG.couple.groomShort;
-  const brideDisplay = lang === "hi" ? "कुसुमन" : WEDDING_CONFIG.couple.brideShort;
+  const brideDisplay = lang === "hi" ? "मुस्कान" : WEDDING_CONFIG.couple.brideShort;
 
   useEffect(() => {
     if (doorState !== "opened") {

@@ -25,9 +25,9 @@ export const WEDDING_CONFIG = {
 
   couple: {
     groomShort: "Parth",
-    brideShort: "Kusuman",
+    brideShort: "Muskan",
     groomFull: "Kumar Parth Singh",
-    brideFull: "Ayushmati Kusuman Singh",
+    brideFull: "Ayushmati Muskan Singh",
     groomParents: "Mrs. Sharda Singh & Shri Nand Kishore Singh",
     groomGrandparents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
     groomAddress: "Village & Post: Kohansi, District Varanasi – 221101",

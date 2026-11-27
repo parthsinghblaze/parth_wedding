@@ -1,4 +1,4 @@
-# Parth & Kusuman — Royal Indian Wedding Invitation (Next.js)
+# Parth & Muskan — Royal Indian Wedding Invitation (Next.js)
 
 A mobile-first, animated Indian wedding invitation built with **Next.js (App Router)**, **React**, **Tailwind CSS**, and **GSAP + ScrollTrigger**, featuring custom gold-and-maroon SVG illustrations, a two-hearts merging loader, royal door opening experience, background music with fade-in, live countdown, `.ics` calendar downloads, and WhatsApp/Email RSVP.
 

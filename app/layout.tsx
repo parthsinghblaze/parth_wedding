@@ -3,26 +3,26 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Parth & Kusuman — Shubh Vivah | 11 December 2026",
+  title: "Parth & Muskan — Shubh Vivah | 11 December 2026",
   description:
-    "Together with their families, Chir. Kumar Parth Singh & Ayushmati Kusuman Singh cordially invite you to celebrate their Shubh Vivah on Friday, 11 December 2026 in Varanasi.",
+    "Together with their families, Chir. Kumar Parth Singh & Ayushmati Muskan Singh cordially invite you to celebrate their Shubh Vivah on Friday, 11 December 2026 in Varanasi.",
   openGraph: {
     type: "website",
-    title: "Parth & Kusuman — Shubh Vivah | 11 December 2026",
+    title: "Parth & Muskan — Shubh Vivah | 11 December 2026",
     description:
-      "You are cordially invited to grace the auspicious wedding celebrations of Parth & Kusuman in Varanasi (6–12 December 2026).",
+      "You are cordially invited to grace the auspicious wedding celebrations of Parth & Muskan in Varanasi (6–12 December 2026).",
     images: [
       {
         url: "/assets/og-preview.jpg",
         width: 1200,
         height: 675,
-        alt: "Parth & Kusuman Wedding Invitation",
+        alt: "Parth & Muskan Wedding Invitation",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Parth & Kusuman — Shubh Vivah",
+    title: "Parth & Muskan — Shubh Vivah",
     description: "11 December 2026 • Varanasi. Tap to open your royal wedding invitation.",
     images: ["/assets/og-preview.jpg"],
   },
