@@ -919,12 +919,12 @@ export default function WeddingInvitation() {
 
                   <div className="text-center">
                     <div className="couple-plaque-row">
-                      <span className="lineage-label">{t.parentsLabel}</span>
-                      <p className="lineage-value">{t.groomParents}</p>
-                    </div>
-                    <div className="couple-plaque-row">
                       <span className="lineage-label">{t.grandparentsLabel}</span>
                       <p className="lineage-value">{t.groomGrandparents}</p>
+                    </div>
+                    <div className="couple-plaque-row">
+                      <span className="lineage-label">{t.parentsLabel}</span>
+                      <p className="lineage-value">{t.groomParents}</p>
                     </div>
                     <div className="couple-plaque-row">
                       <span className="lineage-label">{t.residenceLabel}</span>
@@ -957,12 +957,12 @@ export default function WeddingInvitation() {
 
                   <div className="text-center">
                     <div className="couple-plaque-row">
-                      <span className="lineage-label">{t.parentsLabel}</span>
-                      <p className="lineage-value">{t.brideParents}</p>
-                    </div>
-                    <div className="couple-plaque-row">
                       <span className="lineage-label">{t.grandparentsLabel}</span>
                       <p className="lineage-value">{t.brideGrandparents}</p>
+                    </div>
+                    <div className="couple-plaque-row">
+                      <span className="lineage-label">{t.parentsLabel}</span>
+                      <p className="lineage-value">{t.brideParents}</p>
                     </div>
                     <div className="couple-plaque-row">
                       <span className="lineage-label">{t.residenceLabel}</span>

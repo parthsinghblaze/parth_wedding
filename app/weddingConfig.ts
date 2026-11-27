@@ -22,17 +22,16 @@ export interface WeddingEvent {
 export const WEDDING_CONFIG = {
   audioPath: "/assets/bollywood.mp3",
   audioVolume: 0.45,
-// Late Smt. Phool Kumari Devi & Late Shri Bhola Singh
   couple: {
     groomShort: "Parth",
     brideShort: "Muskan",
     groomFull: "Kumar Parth Singh",
     brideFull: "Ayushmati Muskan Singh",
-    groomParents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
     groomGrandparents: "Mrs. Sharda Singh & Shri Nand Kishore Singh",
+    groomParents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
     groomAddress: "Village & Post: Kohansi, District Varanasi – 221101",
-    brideParents: "Mrs. Suman Singh & Shri Ajay Singh",
     brideGrandparents: "Late Smt. Phool Kumari Devi & Late Shri Bhola Singh",
+    brideParents: "Mrs. Suman Singh & Shri Ajay Singh",
     brideAddress: "Village: Chandapur, Post: Lohata, District Varanasi",
   },
 
