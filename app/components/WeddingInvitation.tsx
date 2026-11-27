@@ -126,8 +126,8 @@ const TRANSLATIONS = {
       },
     } as Record<string, { name: string; dayBadge: string; monthBadge: string; weekday: string; date: string; time: string }>,
     families: [
-      { heading: "Cordially Invited By", names: ["Ankit Singh", "And the entire Singh family"] },
-      { heading: "Hosts", names: ["Satya Prakash Singh", "Vidya Prakash Singh"] },
+      { heading: "Cordially Invited By", names: ["Akshit Singh", "And the entire Singh family"] },
+      { heading: "Hosts", names: ["Jai Prakash Singh", "Satya Prakash Singh", "Vidya Prakash Singh"] },
       { heading: "Humbly Invited By", names: ["Nand Kishore Singh"] },
     ],
   },

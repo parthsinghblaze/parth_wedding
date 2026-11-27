@@ -126,18 +126,18 @@ export const WEDDING_CONFIG = {
   mainVenue: {
     name: "Village and Post: Kohansi",
     address: "District Varanasi – 221101, Uttar Pradesh",
-    directionsUrl: "https://www.google.com/maps/search/?api=1&query=Kohansi+Varanasi+221101",
+    directionsUrl: "https://maps.app.goo.gl/qi5ipY3qRtUQFdYJ9?g_st=iwb",
     embedUrl: "https://maps.google.com/maps?q=Kohansi%20Varanasi%20221101&t=&z=13&ie=UTF8&iwloc=&output=embed",
   },
 
   families: [
     {
       heading: "Cordially Invited By",
-      names: ["Ankit Singh", "And the entire Singh family"],
+      names: ["Akshit Singh", "And the entire Singh family"],
     },
     {
       heading: "Hosts",
-      names: ["Satya Prakash Singh", "Vidya Prakash Singh"],
+      names: ["Jai Prakash Singh", "Satya Prakash Singh", "Vidya Prakash Singh"],
     },
     {
       heading: "Humbly Invited By",
