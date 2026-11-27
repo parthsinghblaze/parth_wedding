@@ -27,7 +27,7 @@ declare global {
 
 const TRANSLATIONS = {
   en: {
-    loadingText: "Loading our love story...",
+    loadingText: "With love & blessings...",
     ganeshaMantra: "|| Salutations to Lord Ganesha ||",
     doorDate: "11 December 2026 • Varanasi",
     tapToOpen: "Tap to Open",
@@ -132,7 +132,7 @@ const TRANSLATIONS = {
     ],
   },
   hi: {
-    loadingText: "हमारी प्रेम कहानी लोड हो रही है...",
+    loadingText: "प्रेम और आशीर्वाद के साथ...",
     ganeshaMantra: "|| श्री गणेशाय नमः ||",
     doorDate: "11 दिसम्बर 2026 • वाराणसी",
     tapToOpen: "निमंत्रण खोलें",
