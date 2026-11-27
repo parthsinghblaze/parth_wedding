@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" role="img" aria-label="Lord Ganesha Blessing Emblem">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C573"/>
+      <stop offset="50%" stop-color="#C9A24B"/>
+      <stop offset="100%" stop-color="#9B7523"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Aura Arch -->
+  <circle cx="90" cy="88" r="76" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7"/>
+  <circle cx="90" cy="88" r="68" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.85"/>
+  <!-- Crown (Mukut) -->
+  <path d="M72 48 C74 36, 82 28, 90 22 C98 28, 106 36, 108 48 Z" fill="#6B1E2B" stroke="url(#goldGrad)" stroke-width="2"/>
+  <path d="M78 48 C80 40, 85 34, 90 30 C95 34, 100 40, 102 48" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <circle cx="90" cy="20" r="3.5" fill="url(#goldGrad)"/>
+  <!-- Ears -->
+  <path d="M68 54 C46 46, 36 62, 42 82 C46 94, 58 96, 66 88" fill="#6B1E2B" fill-opacity="0.12" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M112 54 C134 46, 144 62, 138 82 C134 94, 122 96, 114 88" fill="#6B1E2B" fill-opacity="0.12" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Head & Trunk -->
+  <path d="M68 52 C68 46, 112 46, 112 52 C116 66, 112 84, 100 92 C94 96, 92 104, 96 112 C100 120, 112 122, 118 114 C121 110, 117 104, 112 107" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 92 C72 86, 66 72, 68 52" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Tilak on Forehead -->
+  <path d="M86 54 L90 64 L94 54" stroke="#6B1E2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="90" cy="59" r="2" fill="#6B1E2B"/>
+  <!-- Eyes -->
+  <path d="M75 68 Q80 65 84 68" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M96 68 Q100 65 105 68" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Tusks -->
+  <path d="M78 86 Q72 95 66 96" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M102 86 Q106 90 108 91" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Shoulders & Lotus Base -->
+  <path d="M60 116 C64 102, 74 98, 90 98 C106 98, 116 102, 120 116" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Lotus Petals -->
+  <path d="M46 132 Q68 122 90 132 Q112 122 134 132 Q112 146 90 144 Q68 146 46 132 Z" fill="#6B1E2B" fill-opacity="0.18" stroke="url(#goldGrad)" stroke-width="1.8"/>
+  <path d="M62 136 Q90 120 118 136" stroke="url(#goldGrad)" stroke-width="1.4"/>
+  <circle cx="90" cy="148" r="2.5" fill="#6B1E2B"/>
+</svg>

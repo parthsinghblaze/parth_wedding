@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" fill="none" role="img" aria-label="Sangeet Ceremony Dholak Dandiya and Diyas">
+  <defs>
+    <linearGradient id="gSangeet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C573"/>
+      <stop offset="50%" stop-color="#C9A24B"/>
+      <stop offset="100%" stop-color="#9B7523"/>
+    </linearGradient>
+  </defs>
+  <!-- Arch Frame -->
+  <path d="M25 160 L25 78 Q25 26 110 18 Q195 26 195 78 L195 160" stroke="url(#gSangeet)" stroke-width="1.3" opacity="0.55"/>
+  <!-- Crossed Dandiya Sticks -->
+  <line x1="76" y1="36" x2="144" y2="86" stroke="url(#gSangeet)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="144" y1="36" x2="76" y2="86" stroke="#6B1E2B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="76" cy="36" r="3.5" fill="#6B1E2B"/>
+  <circle cx="144" cy="36" r="3.5" fill="url(#gSangeet)"/>
+  <!-- Musical Notes -->
+  <path d="M52 62 V46 L62 43 V58" stroke="url(#gSangeet)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="49" cy="62" r="3" fill="#6B1E2B"/>
+  <circle cx="59" cy="58" r="3" fill="#6B1E2B"/>
+  <path d="M164 56 V40 L172 43" stroke="url(#gSangeet)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="161" cy="56" r="3" fill="#6B1E2B"/>
+  <!-- Dholak -->
+  <path d="M68 106 C88 94, 132 94, 152 106 L152 132 C132 144, 88 144, 68 132 Z" fill="#6B1E2B" fill-opacity="0.2" stroke="url(#gSangeet)" stroke-width="2.2"/>
+  <ellipse cx="68" cy="119" rx="8" ry="13" fill="#FFF8EC" stroke="url(#gSangeet)" stroke-width="2"/>
+  <ellipse cx="152" cy="119" rx="8" ry="13" fill="#FFF8EC" stroke="url(#gSangeet)" stroke-width="2"/>
+  <!-- Dholak Zigzag Lacing -->
+  <path d="M74 107 L88 133 L102 103 L118 135 L132 103 L146 131" stroke="url(#gSangeet)" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Glowing Diyas -->
+  <path d="M40 144 C40 152, 58 152, 58 144 Z" fill="#6B1E2B" stroke="url(#gSangeet)" stroke-width="1.4"/>
+  <path d="M49 142 C46 136, 49 130, 49 130 C49 130, 52 136, 49 142 Z" fill="#E5C573" stroke="#C9A24B" stroke-width="1"/>
+  <path d="M162 144 C162 152, 180 152, 180 144 Z" fill="#6B1E2B" stroke="url(#gSangeet)" stroke-width="1.4"/>
+  <path d="M171 142 C168 136, 171 130, 171 130 C171 130, 174 136, 171 142 Z" fill="#E5C573" stroke="#C9A24B" stroke-width="1"/>
+</svg>
