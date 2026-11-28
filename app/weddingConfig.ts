@@ -43,7 +43,7 @@ export const WEDDING_CONFIG = {
     ganeshaMantra: "|| Salutations to Lord Ganesha ||",
     shlokaLine1: "May Lord Ganesha, the great and benevolent one, remove all obstacles.",
     shlokaLine2: "May the blessings of Lord Vishwanath and Maa Annapurna always remain upon us.",
-    childrenInvite: "\"Come to Mama's wedding with lots and lots of excitement – Babu!\"",
+    childrenInvite: "\"Come to Mama's wedding with lots and lots of excitement – Balu!\"",
     vishnuBlessing:
       "May Lord Vishnu bring auspiciousness and blessings. May all obstacles be removed and all work be completed successfully.",
   },
