@@ -230,8 +230,8 @@ const TRANSLATIONS = {
       },
     } as Record<string, { name: string; dayBadge: string; monthBadge: string; weekday: string; date: string; time: string }>,
     families: [
-      { heading: "स्नेही निवेदक", names: ["अंकित सिंह", "एवं समस्त सिंह परिवार"] },
-      { heading: "स्वागताकांक्षी", names: ["सत्य प्रकाश सिंह", "विद्या प्रकाश सिंह"] },
+      { heading: "स्नेही निवेदक", names: ["अक्षित सिंह", "एवं समस्त सिंह परिवार"] },
+      { heading: "स्वागताकांक्षी", names: ["जय प्रकाश सिंह", "सत्य प्रकाश सिंह", "विद्या प्रकाश सिंह"] },
       { heading: "विनीत", names: ["नंद किशोर सिंह"] },
     ],
   },
