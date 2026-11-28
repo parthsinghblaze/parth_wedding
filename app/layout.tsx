@@ -13,7 +13,7 @@ export const metadata: Metadata = {
       "You are cordially invited to grace the auspicious wedding celebrations of Parth & Muskan in Varanasi (6–12 December 2026).",
     images: [
       {
-        url: "/assets/og-preview.jpg",
+        url: "/assets/og-preview.jpg?v=2",
         width: 1200,
         height: 675,
         alt: "Parth & Muskan Wedding Invitation",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Parth & Muskan — Shubh Vivah",
     description: "11 December 2026 • Varanasi. Tap to open your royal wedding invitation.",
-    images: ["/assets/og-preview.jpg"],
+    images: ["/assets/og-preview.jpg?v=2"],
   },
 };
 
