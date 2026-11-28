@@ -62,8 +62,8 @@ const TRANSLATIONS = {
     grandparentsLabel: "Grandparents",
     residenceLabel: "Residence",
     groomFull: "Kumar Parth Singh",
-    groomParents: "Mrs. Sharda Singh & Shri Nand Kishore Singh",
-    groomGrandparents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
+    groomParents: "Mrs. Sushma Singh & Shri Jai Prakash Singh",
+    groomGrandparents: "Mrs. Sharda Singh & Shri Nand Kishore Singh",
     groomAddress: "Village & Post: Kohansi, District Varanasi – 221101",
     brideFull: "Ayushmati Muskan Singh",
     brideParents: "Mrs. Suman Singh & Shri Ajay Singh",
@@ -166,12 +166,12 @@ const TRANSLATIONS = {
     grandparentsLabel: "दादा-दादी",
     residenceLabel: "निवास",
     groomFull: "कुमार पार्थ सिंह",
-    groomParents: "श्रीमती शारदा सिंह एवं श्री नंद किशोर सिंह",
-    groomGrandparents: "श्रीमती सुषमा सिंह एवं श्री जय प्रकाश सिंह",
+    groomParents: "श्रीमती सुषमा सिंह एवं श्री जय प्रकाश सिंह",
+    groomGrandparents: "श्रीमती शारदा सिंह एवं श्री नंद किशोर सिंह",
     groomAddress: "ग्राम व पोस्ट: कोहनसी, जिला वाराणसी – 221101",
     brideFull: "आयुष्मती मुस्कान सिंह",
-    brideParents: "स्व. श्रीमती फूल कुमारी देवी एवं स्व. श्री भोला सिंह",
-    brideGrandparents: "श्रीमती सुमन सिंह एवं श्री अजय सिंह",
+    brideParents: "श्रीमती सुमन सिंह एवं श्री अजय सिंह",
+    brideGrandparents: "स्व. श्रीमती फूल कुमारी देवी एवं स्व. श्री भोला सिंह",
     brideAddress: "ग्राम: चंदापुर, पोस्ट: लोहता, जिला वाराणसी",
     programTimeline: "मांगलिक कार्यक्रम",
     auspiciousCeremonies: "शुभ विवाह समारोह",
@@ -1074,7 +1074,7 @@ export default function WeddingInvitation() {
                   src={mainVenue.embedUrl}
                   className="w-full h-72 border-0 block"
                   loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+                  referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                 />
               </div>

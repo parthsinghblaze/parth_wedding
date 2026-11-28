@@ -125,8 +125,9 @@ export const WEDDING_CONFIG = {
   mainVenue: {
     name: "Village and Post: Kohansi",
     address: "District Varanasi – 221101, Uttar Pradesh",
-    directionsUrl: "https://maps.app.goo.gl/qi5ipY3qRtUQFdYJ9?g_st=iwb",
-    embedUrl: "https://maps.google.com/maps?q=Kohansi%20Varanasi%20221101&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=25.444762290544148,82.98909017815429",
+    embedUrl:
+      "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1071.1205109576074!2d82.98909017815429!3d25.444762290544148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1795850615116!5m2!1sen!2sin",
   },
 
   families: [
